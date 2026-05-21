@@ -1,0 +1,28 @@
+[project]
+name = "multi-agent-flow"
+version = "0.1.0"
+description = "Enterprise-grade Multi-Agent Research Assistant using LangGraph"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=0.1.18",
+    "langchain-core>=0.2.19",
+    "langchain-groq>=0.1.6",
+    "tavily-python>=0.3.3",
+    "pydantic>=2.8.2",
+    "pydantic-settings>=2.3.4",
+    "rich>=13.7.1"
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["agents", "core", "graph", "tools"]
+
+[tool.pytest.ini_options]
+minversion = "6.0"
+addopts = "-ra -q"
+testpaths = [
+    "tests",
+]

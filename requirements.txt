@@ -1,0 +1,8 @@
+langgraph>=0.1.18
+langchain-core>=0.2.19
+langchain-groq>=0.1.6
+tavily-python>=0.3.3
+pydantic>=2.8.2
+pydantic-settings>=2.3.4
+pytest>=8.3.2
+rich>=13.7.1
